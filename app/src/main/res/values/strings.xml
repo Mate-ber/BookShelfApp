@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">BookShelf</string>
+    <string name="error_loading">Error Loading</string>
+    <string name="loading_book">Loading Book...</string>
+    <string name="back">Back</string>
+    <string name="no_image">No Image</string>
+    <string name="description">Description:</string>
+    <string name="book_id_label">Book ID: %s</string>
+    <string name="search_books_label">Search Books</string>
+    <string name="search_icon_description">Search</string>
+    <string name="retry_button">Retry</string>
+    <string name="error_network_detail">Network Error: Please check your internet connection and try again.</string>
+    <string name="error_server_detail">Server Error: Could not reach the book service. (%d)</string>
+    <string name="error_unexpected_detail">An unexpected error occurred: %s</string>
+    <string name="clear_search_description">Clear search query</string>
+</resources>
